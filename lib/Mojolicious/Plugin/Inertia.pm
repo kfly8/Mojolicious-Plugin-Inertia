@@ -24,7 +24,7 @@ sub register {
     if (ref $layout) {
         $render{inline} = $layout->slurp;
     }
-    elsif ($layout !~ m{\A[\w./-]+\z}) {
+    elsif ($layout =~ /[<%\n]/) {    # HTML, not the name of a template
         $render{inline} = $layout;
     }
     else {
@@ -64,7 +64,7 @@ sub register {
         my $partial_data      = $c->req->headers->header('X-Inertia-Partial-Data');
         my $partial_component = $c->req->headers->header('X-Inertia-Partial-Component');
         if (length($partial_data) && length($partial_component) && $partial_component eq $component) {
-            my @only_keys = split /,/, $partial_data;
+            my @only_keys = split /\s*,\s*/, $partial_data;
             $props = { map { $_ => $props->{$_} } grep { exists $props->{$_} } @only_keys };
         }
 
