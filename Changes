@@ -2,6 +2,8 @@ Revision history for Perl extension Mojolicious-Plugin-Inertia
 
 {{$NEXT}}
 
+v0.11.0 2026-12-25T13:46:21Z
+
     - Preserve Unicode props in the HTML data-page attribute.
     - Apply partial reloads only when the component name matches exactly.
     - Ignore unknown partial reload keys while preserving explicit nulls.
