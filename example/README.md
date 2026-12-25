@@ -6,7 +6,7 @@ This example demonstrates a practical implementation of Inertia.js with Mojolici
 
 ### Prerequisites
 
-- Perl 5.16+ with Mojolicious
+- Perl 5.24+ with Mojolicious
 - Carton, Carmel - perl module dependency manager
 - Node.js 16+ and npm
 

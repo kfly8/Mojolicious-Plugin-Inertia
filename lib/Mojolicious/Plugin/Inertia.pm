@@ -1,10 +1,11 @@
 package Mojolicious::Plugin::Inertia;
+use 5.024000;
 use Mojo::Base 'Mojolicious::Plugin';
 use Mojo::JSON qw(encode_json);
 use Scalar::Util qw(reftype);
 use Carp qw(croak);
 
-our $VERSION = "0.01";
+our $VERSION = "v0.10.0";
 
 sub register {
     my ($self, $app, $conf) = @_;
